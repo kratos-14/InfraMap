@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" role="img" aria-labelledby="title desc">
+  <defs>
+    <pattern id="ethernet-ports" width="13" height="25" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="11" height="21" rx="1.5" fill="#111820" stroke="#64717d" stroke-width="1"/>
+      <path d="M3 5h7M3 8h7" stroke="#d4a84f" stroke-width="1"/>
+      <path d="M4 17h5" stroke="#64717d" stroke-width="1"/>
+    </pattern>
+
+    <style>
+      .case { fill: #242b32; stroke: #111820; stroke-width: 2; }
+      .face { fill: #343d46; }
+      .label { fill: #f2f4f6; font: 15px Arial, sans-serif; }
+      .model { fill: #cbd3da; font: 12px Arial, sans-serif; }
+      .led { fill: #67c587; }
+    </style>
+  </defs>
+
+  <rect width="480" height="200" fill="#f4f6f8"/>
+
+  <!-- 16-port switch -->
+  <g transform="translate(40 50)">
+    <rect class="case" width="400" height="112" rx="8"/>
+    <rect class="face" x="7" y="7" width="386" height="98" rx="5"/>
+    <text class="label" x="22" y="46">Cisco</text>
+    <text class="model" x="22" y="68">16-port switch</text>
+    <circle class="led" cx="108" cy="30" r="3"/>
+    <text class="model" x="118" y="34">POWER</text>
+    <rect x="160" y="42" width="208" height="25" fill="url(#ethernet-ports)"/>
+    <text class="model" x="160" y="84">16 × Ethernet</text>
+  </g>
+
+</svg>
